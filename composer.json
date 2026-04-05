@@ -1,0 +1,30 @@
+{
+    "name": "fleetq/website-plugin-ecommerce",
+    "description": "E-commerce blocks and multi-provider checkout (Stripe, Paddle) for the FleetQ Website Builder",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["fleetq", "plugin", "website", "ecommerce", "stripe", "paddle", "checkout"],
+    "homepage": "https://github.com/FleetQ/website-plugin-ecommerce",
+    "require": {
+        "php": "^8.2",
+        "fleetq/plugin-sdk": "^1.0",
+        "stripe/stripe-php": "^13.0|^14.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["FleetQ\\EcommercePlugin\\EcommercePluginServiceProvider"]
+        },
+        "fleet": {
+            "plugin": "website-ecommerce",
+            "name": "Website E-commerce",
+            "min-version": "1.3.0"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "FleetQ\\EcommercePlugin\\": "src/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
